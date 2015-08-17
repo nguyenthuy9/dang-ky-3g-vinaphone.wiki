@@ -1,0 +1,2 @@
+Huong dan cach [cach dang ky 3G Vinaphone](http://3gvinaphone.vn/huong-dan-dang-ky-3g-vinaphone/)!
+Dịch vụ đăng ký 3G Vinaphone rất đơn giản và hiệu quả, sử dụng ngay sau khi tổng đài thông báo đăng ký thành công. Vinaphone là một trong những nhà cung cấp dịch vụ di động hàng đầu ở Việt Nam. Không chỉ viễn thông di động mà dịch vụ 3G Vinaphone cũng thuộc loại hàng đầu với những cam kết dịch vụ di động tốt nhất cho khách hàng. 
